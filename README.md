@@ -2,13 +2,13 @@
 
 An RP2040-based microcontroller development board with an integrated macropad which provides GPIO controls with keyboard keys on a single PCB, plus a custom BASIC interpreter and disk operating system.
 
-Documentation page: <a href="https://nicholaslim.me/macro-microcontroller-2">https://nicholaslim.me/macro-microcontroller-2</a>
+Documentation page: <a href="https://nicholas1023.github.io/macro-microcontroller-2">https://nicholas1023.github.io/macro-microcontroller-2</a>
 
 Hack Club Stardance Challenge project: <a href="https://stardance.hackclub.com/projects/21502">https://stardance.hackclub.com/projects/21502</a>
 
 <img src="Assets/board.jpg">
 
-View hardware demonstration at <a href="https://nicholaslim.me/macro-microcontroller-2/assets/hardware-demo.mp4">https://nicholaslim.me/macro-microcontroller-2/assets/hardware-demo.mp4</a>!
+View hardware demonstration at <a href="https://nicholas1023.github.io/macro-microcontroller-2/assets/hardware-demo.mp4">https://nicholas1023.github.io/macro-microcontroller-2/assets/hardware-demo.mp4</a>!
 
 ## What's New?
 1. Microcontroller unit directly soldered on board!
@@ -75,7 +75,7 @@ Currently available statements:
 9. `REM`: Add comments to your program.
 
 For example programs, see <a href="Firmware Files/example.bas">Firmware Files/example.bas</a>.
-Try out the web editor at <a href="https://editor.nicholaslim.me/macro-microcontroller">https://editor.nicholaslim.me/macro-microcontroller</a>!
+Try out the web editor at <a href="https://nicholas1023.github.io/editor/macro-microcontroller">https://nicholas1023.github.io/editor/macro-microcontroller</a>!
 
 ## Schematics
 <img src="Assets/schematics.svg">
