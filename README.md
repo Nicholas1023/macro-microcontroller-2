@@ -80,24 +80,6 @@ Try out the web editor at <a href="https://nicholas1023.github.io/editor/macro-m
 ## Schematics
 <img src="Assets/schematics.svg">
 
-View PCB file at https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FNicholas1023%2Fmacro-microcontroller-2%2Fblob%2Fmain%2FPCB%20Files%2Fmacro-microcontroller-2.kicad_pcb!
-
-## Repository Structure
-```
-main
- ├── /docs ← Documentation website and datasheet files are here
- ├── /Assets ← Images and videos are here
- │     └── /Journal ← Images for JOURNAL.md
- ├── /PCB Files ← .kicad_ files are here
- ├── /Production Files ← Gerber and BOM files are here
- ├── /Printing Files ← STLs are here
- ├── /Firmware Files ← Firmware files are here
- ├── JOURNAL.md ← Devlogs
- ├── README.md ← This file
- ├── LICENSE.txt ← License
- └── schematics.pdf ← Schematics
- ```
-
 ## Bill of Materials (Excluding DNP)
 |Component|Ref Designator|Qty|Footprint|
 |---------|--------------|---|---------|
